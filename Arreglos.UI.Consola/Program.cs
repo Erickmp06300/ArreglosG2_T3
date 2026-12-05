@@ -25,6 +25,8 @@ public class Program
             verPares.Ordenar();
             Console.WriteLine(verPares);
 
+
+
             /*
             oMiArreglo.Agregar(10);
             oMiArreglo.Agregar(5);
@@ -32,36 +34,35 @@ public class Program
             Console.WriteLine(oMiArreglo);
             Console.ReadKey();
 
-            oMiArreglo.Insertar(200, 1);
             oMiArreglo.Insertar(200, -50);
 
             Console.WriteLine(oMiArreglo);
 
-            oMiArreglo.Eliminar(0);
-            */
+            oMiArreglo.Eliminar(0);*/
+
         }
         catch (Exception ex)
         {
             Console.WriteLine(ex.Message);
         }
 
+
         Console.WriteLine(oMiArreglo);
 
-        /*
-        oMiArreglo.Llenar(5, 20);
+        /* oMiArreglo.Llenar(5, 20);
 
-        Console.WriteLine("\nArreglo desordenado");
-        Console.WriteLine(oMiArreglo);
+         Console.WriteLine("\nArreglo desordenado");
+         Console.WriteLine(oMiArreglo);
 
-        Console.WriteLine("\nArreglo ordenado ascendente");
-        oMiArreglo.Ordenar();
-        Console.WriteLine(oMiArreglo);
+         Console.WriteLine("\nArreglo ordenado ascendente");
+         oMiArreglo.Ordenar();
+         Console.WriteLine(oMiArreglo);
 
-        Console.WriteLine("\nArreglo ordenado descendente");
-        oMiArreglo.Ordenar(false);
-        Console.WriteLine(oMiArreglo);
+         Console.WriteLine("\nArreglo ordenado descendente");
+         oMiArreglo.Ordenar(false);
+         Console.WriteLine(oMiArreglo);
         */
-
         Console.ReadKey();
+
     }
 }
