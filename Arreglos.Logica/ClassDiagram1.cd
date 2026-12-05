@@ -3,7 +3,7 @@
   <Class Name="Arreglos.Logica.MiArreglo">
     <Position X="5" Y="2" Width="2.25" />
     <TypeIdentifier>
-      <HashCode>AIIAAAAQAAAAAAQEAAAAAQAAAgAAAEAAAAAAABAAAAQ=</HashCode>
+      <HashCode>AIIAAAAQAAQAAAQEAAAAAQAAAoAAAEAIAAAAABAAAAQ=</HashCode>
       <FileName>MiArreglo.cs</FileName>
     </TypeIdentifier>
   </Class>

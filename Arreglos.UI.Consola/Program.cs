@@ -1,5 +1,5 @@
-﻿using Arreglos.Logica;
-
+﻿
+using Arreglos.Logica;
 
 public class Program
 {
@@ -10,6 +10,22 @@ public class Program
         MiArreglo oMiArreglo = new MiArreglo(5);
         try
         {
+            oMiArreglo.Llenar(1, 100);
+            Console.WriteLine(oMiArreglo);
+
+            Console.ReadKey();
+
+            Console.WriteLine("\nPares desordenados\n");
+
+            var verPares = oMiArreglo.ObtenerPares();
+            Console.WriteLine(verPares);
+
+            Console.ReadKey();
+            Console.WriteLine("\nPares ordenados\n");
+            verPares.Ordenar();
+            Console.WriteLine(verPares);
+
+            /*
             oMiArreglo.Agregar(10);
             oMiArreglo.Agregar(5);
             oMiArreglo.Agregar(-4);
@@ -17,30 +33,35 @@ public class Program
             Console.ReadKey();
 
             oMiArreglo.Insertar(200, 1);
+            oMiArreglo.Insertar(200, -50);
 
+            Console.WriteLine(oMiArreglo);
 
+            oMiArreglo.Eliminar(0);
+            */
         }
         catch (Exception ex)
         {
             Console.WriteLine(ex.Message);
         }
 
-
         Console.WriteLine(oMiArreglo);
-        /* oMiArreglo.Llenar(5, 20);
 
-         Console.WriteLine("\nArreglo desordenado");
-         Console.WriteLine(oMiArreglo);
+        /*
+        oMiArreglo.Llenar(5, 20);
 
-         Console.WriteLine("\nArreglo ordenado ascendente");
-         oMiArreglo.Ordenar();
-         Console.WriteLine(oMiArreglo);
+        Console.WriteLine("\nArreglo desordenado");
+        Console.WriteLine(oMiArreglo);
 
-         Console.WriteLine("\nArreglo ordenado descendente");
-         oMiArreglo.Ordenar(false);
-         Console.WriteLine(oMiArreglo);
+        Console.WriteLine("\nArreglo ordenado ascendente");
+        oMiArreglo.Ordenar();
+        Console.WriteLine(oMiArreglo);
+
+        Console.WriteLine("\nArreglo ordenado descendente");
+        oMiArreglo.Ordenar(false);
+        Console.WriteLine(oMiArreglo);
         */
-        Console.ReadKey();
 
+        Console.ReadKey();
     }
 }
